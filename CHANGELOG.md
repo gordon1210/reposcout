@@ -14,6 +14,7 @@ within their section.
 
 - Update the dashboard to React Flow 13 while preserving graph zoom and viewport margins.
 - Update the daemon filesystem watcher to notify 9 for more reliable recursive watches.
+  Building from source now requires Rust 1.91 or later.
 
 ### Fixed
 
