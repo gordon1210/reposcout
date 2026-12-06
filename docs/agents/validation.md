@@ -61,8 +61,9 @@ intended full-suite command.
 - Do not run an unbounded RepoScout scan or benchmark against a large external repository without
   explicit user authorization. Prefer focused targets and bounded history.
 - Record the exact session/PID for every manually authorized resource-intensive command and
-  monitor it. If it unexpectedly exceeds 180 seconds, 1 GiB RSS, or one RepoScout CLI child, stop
-  only that recorded agent-owned session and report what happened.
+  monitor it. If it unexpectedly exceeds 180 seconds, 3 GiB aggregate RSS across the session's
+  processes, or one RepoScout CLI child, stop only that recorded agent-owned session and report
+  what happened.
 - If a guardrail stops broad validation, run the smallest relevant targeted checks and state
   plainly what was not run.
 

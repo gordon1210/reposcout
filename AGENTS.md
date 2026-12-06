@@ -53,7 +53,7 @@ port-based termination. Routine validation uses one-shot commands.
 - Do not override the serialized test harness, `RUST_TEST_THREADS`, the shared two-worker test
   configuration, or the shared CLI command helper during routine validation.
 - Record and monitor authorized resource-intensive sessions. If one unexpectedly exceeds 180
-  seconds, 1 GiB RSS, or one RepoScout child, stop only that recorded agent-owned session and report
+  seconds, 3 GiB RSS, or one RepoScout child, stop only that recorded agent-owned session and report
   it. Fall back to the smallest relevant checks and disclose omissions.
 
 ### Keep changes narrow

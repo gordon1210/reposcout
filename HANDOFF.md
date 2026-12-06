@@ -5,7 +5,7 @@ A running handoff for the next agent picking up **reposcout**. Read this first f
 reference it routes to under `docs/agents/` for *how to work in the repo*. Use `README.md` for
 user-facing behavior.
 
-_Last updated: 2026-11-23 · latest release 0.6.1 · JSON `SCHEMA_VERSION` 2.0 ·
+_Last updated: 2026-12-06 · latest release 0.6.1 · JSON `SCHEMA_VERSION` 2.0 ·
 `ANALYZER_VERSION` 28_
 
 ---
@@ -480,6 +480,9 @@ less honest?
 
 - Fresh shells don't have cargo on PATH: `source "$HOME/.cargo/env"` first.
 - **Rebuild `--release` after every code change** so the global symlink stays current.
+- Run local builds and checks serially under the
+  [validation guardrails](docs/agents/validation.md#resource-safety-guardrails). The RSS cap covers
+  the whole session, not each process. Dedicated measurements and evaluations keep their own budgets.
 - Global flags come **after** any subcommand (git-style; `args_conflicts_with_subcommands`).
 - Add cross-cutting duplication policy in `dup/mod.rs` orchestration (currently
   `analyze_with_diagnostics`), not in the frozen `exact::detect` / `fuzzy::detect` adapters.
