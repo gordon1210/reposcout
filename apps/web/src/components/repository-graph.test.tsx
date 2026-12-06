@@ -25,7 +25,7 @@ vi.mock("@xyflow/react", () => ({
   Handle: () => null,
   MarkerType: { ArrowClosed: "arrow-closed" },
   Panel: ({ children }: { children: ReactNode }) => <div>{children}</div>,
-  useStore: (
+  useViewportStore: (
     selector: (state: { transform: [number, number, number] }) => unknown
   ) => selector({ transform: [0, 0, 1] }),
   MiniMap: ({
@@ -114,7 +114,7 @@ vi.mock("@xyflow/react", () => ({
       style: { opacity: number }
     }>
     minZoom: number
-    fitViewOptions: { minZoom: number }
+    fitViewOptions: { minZoom: number; padding: string }
     onNodeClick?: (
       event: React.MouseEvent,
       node: (typeof nodes)[number]
@@ -148,6 +148,7 @@ vi.mock("@xyflow/react", () => ({
       data-testid="react-flow"
       data-min-zoom={minZoom}
       data-fit-min-zoom={fitViewOptions.minZoom}
+      data-fit-padding={fitViewOptions.padding}
     >
       {nodes.map((node) => (
         <button
@@ -381,6 +382,10 @@ describe("RepositoryGraph", () => {
     expect(screen.getByTestId("react-flow")).toHaveAttribute(
       "data-fit-min-zoom",
       "0.42"
+    )
+    expect(screen.getByTestId("react-flow")).toHaveAttribute(
+      "data-fit-padding",
+      "6.9%"
     )
     const file = screen.getByRole("button", {
       name: "Select file src/module-0.ts",

@@ -2,7 +2,6 @@ import { useCallback, useEffect, useMemo, useState } from "react"
 import { useLocation, useNavigate } from "react-router"
 import { AlertTriangle, Network, RotateCcw } from "lucide-react"
 import type { NodeMouseHandler } from "@xyflow/react"
-import "@xyflow/react/dist/style.css"
 
 import { Button } from "@/components/ui/button"
 import {

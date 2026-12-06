@@ -5,7 +5,7 @@ import {
   Handle,
   Position,
   getBezierPath,
-  useStore,
+  useViewportStore,
   type EdgeProps,
   type NodeProps,
 } from "@xyflow/react"
@@ -42,7 +42,7 @@ export const ExplorerEntityNode = memo(function ExplorerEntityNode({
   selected,
 }: NodeProps<ExplorerNode>) {
   const entity = data.entity
-  const glance = useStore(glanceZoomSelector)
+  const glance = useViewportStore(glanceZoomSelector)
   const handleColor =
     entity.kind === "file"
       ? languageColor(entity.report.language)
@@ -286,7 +286,7 @@ export const ExplorerGroupNode = memo(function ExplorerGroupNode({
   selected,
 }: NodeProps<ExplorerGroupFlowNode>) {
   const group = data.group
-  const glance = useStore(glanceZoomSelector)
+  const glance = useViewportStore(glanceZoomSelector)
   const visibleMembers = group.members.length
   const totalMembers = group.totalMembers ?? visibleMembers
   const memberCount =

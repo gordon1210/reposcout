@@ -6,6 +6,16 @@ within their section.
 
 ## [Unreleased]
 
+### Security
+
+- Update the frontend lint toolchain's transitive `cross-spawn` and `minimatch` dependencies.
+
+### Changed
+
+- Update the dashboard to React Flow 13 while preserving graph zoom and viewport margins.
+- Update the daemon filesystem watcher to notify 9 for more reliable recursive watches.
+  Building from source now requires Rust 1.91 or later.
+
 ### Fixed
 
 - Recognize PHP `match` expressions used as cast or `clone` operands. Analyzer version 28

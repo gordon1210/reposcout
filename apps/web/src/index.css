@@ -1,4 +1,7 @@
+@layer theme, base, xyflow, components, utilities;
+
 @import "tailwindcss";
+@import "@xyflow/react/style.css";
 @import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
