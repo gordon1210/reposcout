@@ -582,17 +582,18 @@ function GraphCanvas({
         maxZoom={1.5}
         fitView
         fitViewOptions={{
-          padding: 0.16,
+          padding: "6.9%",
           minZoom: initialFitMinZoom,
           maxZoom: 1,
         }}
+        elevateEdgesOnSelect={false}
         onlyRenderVisibleElements
         proOptions={{ hideAttribution: true }}
       >
         <Background variant={BackgroundVariant.Dots} gap={20} size={1} />
         <Controls
           showInteractive={false}
-          fitViewOptions={{ padding: 0.12, minZoom: 0.08, maxZoom: 1 }}
+          fitViewOptions={{ padding: "5.36%", minZoom: 0.08, maxZoom: 1 }}
         />
         <Panel position="top-right" className="pointer-events-none">
           <CanvasLegend legend={legend} typeFocused={typeFocused} />
