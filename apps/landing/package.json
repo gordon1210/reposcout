@@ -11,22 +11,22 @@
     "typecheck": "tsc -b --pretty false"
   },
   "dependencies": {
-    "@fontsource-variable/manrope": "^5.3.0",
-    "@fontsource/instrument-serif": "^5.3.0",
-    "lucide-react": "^1.81.0",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@reposcout/eslint-config": "workspace:*",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.0",
-    "eslint": "^10.15.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^10.17.0",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.0"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
   }
 }
